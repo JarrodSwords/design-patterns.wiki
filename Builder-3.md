@@ -17,6 +17,8 @@ I learned a lot about this problematic design pattern, the shortcomings of the w
 
 ## Motivation
 
+[Domains](https://github.com/JarrodSwords/design-patterns/wiki/01.-Domains)
+
 ## Intent
 
 From *Design Patterns: Elements of Reusable Object-Oriented Software*
