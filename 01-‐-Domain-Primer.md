@@ -5,7 +5,7 @@ An E-commerce app deals with the selling of goods/services online.
 A doctor's office app may deal with the scheduling or management of appointments.
 A domain is not code, an application, or a layer in an application - it is the reason for the application's existence and extends to business processes and people.
 
-## Domain Layers
+# Domain Layers
 
 A domain layer is a layer of an app where the the business rules of a domain are codified.
 Architectures often seek to isolate this layer since it tackles the core logic of an app.
@@ -17,11 +17,11 @@ Code that directly accesses secondary storage or manipulates a user interface wo
 
 While acknowledging the nuanced differences of the terms, it is common for the terms domain, model, and system to be used interchangeably.
 
-## Domain Driven Design
+# Domain Driven Design
 
 Domain Driven Design is an umbrella term for a set of principles, techniques, strategies, and methodologies for building software with a heavy focus on successfully modeling a domain.
 
-## Rich Domains
+# Rich Domains
 
 Rich domain models are perhaps most easily explained by contrasting them with their opposite - anemic domain models.
 
