@@ -9,6 +9,7 @@ A domain is not code, an application, or a layer in an application - it is the r
 
 A domain layer is a layer of an app where the the business rules of a domain are codified.
 Architectures often seek to isolate this layer since it tackles the core logic of an app.
+Code here often answers the question, "What can I do in this app?"
 
 There may be more than one domain layer in a domain depending on the structure of the app.
 For example, an E-commerce app may be split into several subdomains such as ordering, billing, packing, shipping, etc..
