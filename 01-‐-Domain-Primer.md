@@ -1,4 +1,4 @@
-## Domains
+# Domains
 
 A domain is the problem set of an application.
 An E-commerce app deals with the selling of goods/services online.
