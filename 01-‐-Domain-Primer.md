@@ -13,6 +13,7 @@ Code here often answers the question, "What can I do in this app?"
 
 There may be more than one domain layer in a domain depending on the structure of the app.
 For example, an E-commerce app may be split into several subdomains such as ordering, billing, packing, shipping, etc..
+Each of these 
 
 Code that directly accesses secondary storage or manipulates a user interface would typically not be located in a domain layer.
 
