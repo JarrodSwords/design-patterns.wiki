@@ -1,9 +1,25 @@
 # Domains
 
-A domain can be summarized as the problem set of an application.
-An E-commerce app's domain is geared around selling things online.
-An appointment domain deals with scheduling or managing appointments.
-The domain layer of an application is where architectures such as the Onion Architecture codify the business rules of a particular domain.
+A domain is the problem set of an application.
+An E-commerce app deals with the selling of goods/services online.
+A doctor's office app may deal with the scheduling or management of appointments.
+A domain is not code, an application, or a layer in an application - it is the reason for the application's existence and extends to business processes and people.
+
+## Domain Layers
+
+A domain layer is a layer of an app where the the business rules of a domain are codified.
+Architectures often seek to isolate this layer since it tackles the core logic of an app.
+
+There may be more than one domain layer in a domain depending on the structure of the app.
+For example, an E-commerce app may be split into several subdomains such as ordering, billing, packing, shipping, etc..
+
+Code that directly accesses secondary storage or manipulates a user interface would typically not be located in a domain layer.
+
+While acknowledging the nuanced differences of the terms, it is common for the terms domain, model, and system to be used interchangeably.
+
+## Domain Driven Design
+
+Domain Driven Design is an umbrella term for a set of principles, techniques, strategies, and methodologies for building software with a heavy focus on successfully modeling a domain.
 
 ## Rich Domains
 
