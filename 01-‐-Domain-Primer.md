@@ -1,5 +1,3 @@
-# Domain Primer
-
 ## Domains
 
 A domain is the problem set of an application.
